@@ -20,4 +20,8 @@ const UserSchema = new Schema({
     default: Date.now,
   },
 });
+
+// const User = mongoose.model("user", UserSchema);
+// UsercreateIndexes();
+// module.exports = User;
 module.exports = mongoose.model("user", UserSchema);
