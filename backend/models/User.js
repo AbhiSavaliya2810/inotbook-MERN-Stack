@@ -21,7 +21,4 @@ const UserSchema = new Schema({
   },
 });
 
-// const User = mongoose.model("user", UserSchema);
-// UsercreateIndexes();
-// module.exports = User;
 module.exports = mongoose.model("user", UserSchema);
